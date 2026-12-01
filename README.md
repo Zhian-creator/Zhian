@@ -74,7 +74,7 @@ The model constructs dynamic state representations from real vulnerability-repai
 
 Zhian is not invoked for every task. Repair tasks are first handled by the Zhian·Changying multi-agent pipeline driven by DeepSeek V4 Flash. Candidate patches undergo layered self-validation within the system, followed by a bounded feedback loop among root-cause analysis, patch generation, and revalidation based on failure attribution. Cases that still fail self-validation after the internal loop are escalated to Zhian. Zhian then performs an additional analysis and repair attempt using the crash evidence, root-cause analyses, candidate patches, and validation failures accumulated by the pipeline.
 
-In a separate Patch-only evaluation, Zhian (Zhian-27B) passed both S3 functionality tests and S4 target-vulnerability validation on 848 of 920 tasks, achieving a success rate of 92.2%. On a separately compiled subset of 50 tasks that the full repair pipeline failed to solve, Zhian independently repaired 41 (82.0%), demonstrating complementary repair capability on pipeline failures.
+In a separate Patch-only evaluation, Zhian (Zhian-27B) passed both S3 functionality tests and S4 target-vulnerability validation on 848 of 920 tasks, achieving a success rate of 92.2%.
 
 ## 4. Key Innovations
 
